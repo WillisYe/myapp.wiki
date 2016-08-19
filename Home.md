@@ -6,4 +6,12 @@
 * [Echarts](http://echarts.baidu.com/index.html)
 * [amcharts](https://www.amcharts.com/)
 * [fusioncharts](http://www.fusioncharts.com/)
+### JS框架
+* [angular](https://angularjs.org/)
+* [ionic](http://ionicframework.com/)
+* [react](https://facebook.github.io/react/)
+* [backbone](https://github.com/jashkenas/backbone)
+* [vue](http://cn.vuejs.org/)
+* [riot](https://muut.com/)
+* [avalon](http://avalonjs.coding.me/)
 
