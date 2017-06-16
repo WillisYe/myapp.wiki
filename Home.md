@@ -38,3 +38,26 @@
 * 《深入浅出Nodejs》: http://pan.baidu.com/s/1jHKWRp8
 * 《Nodejs入门手册》: http://pan.baidu.com/s/1gfHVyBT
 
+编码规范
+
+mdo写的编码规范中文翻译版
+JavaScript
+
+JavaScript 标准参考教程-阮一峰
+ECMAScript 6
+blog
+
+阮一峰博客
+汤姆大叔的博客
+张鑫旭的博客
+小胡子哥的博客
+文档
+
+前端开发中文文档导航
+资源库
+
+百度静态资源公共库
+前端优化
+
+高性能JavaScript编程
+
