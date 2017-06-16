@@ -67,3 +67,60 @@
 <li><a href="http://blog.stoatme.com/usr/uploads/2013/07/4214363339.pdf">高性能JavaScript编程</a></li>
 </ul>
 
+## 前端团队
+- [百度FEX](http://fex.baidu.com/)
+- [百度EFE](http://efe.baidu.com/)
+- [腾讯全端 AlloyTeam ](http://www.alloyteam.com/)
+- [360奇舞团](https://75team.com/)
+- [淘宝前端团队FED](http://taobaofed.org/)
+- [alinode](https://alinode.aliyun.com/blog)
+- [京东凹凸实验室](https://aotu.io/)
+
+镜像问题：[国内的知名前端团队有哪些，如何通过校招进入？](https://www.zhihu.com/question/48216623)
+
+## 个人站点推荐
+- [Web 技术研究所](https://www.web-tinker.com/)
+通过google搜索问题发现了他的一篇深度好文，还有系列专题
+- [阮一峰老师的博客](http://www.ruanyifeng.com/blog/archives.html)
+不用多说，带领很多人入门
+- [张鑫旭的博客](http://www.zhangxinxu.com/wordpress/)
+学css必看
+- [360搜索前端负责人屈屈的博客](https://imququ.com)
+http2.0系列专题
+- [汤姆大叔的博客](http://www.cnblogs.com/tomxu/archive/2011/12/15/2288411.html)
+深入理解javascript系列，缺点是时间比较久了
+- [左耳朵耗子的博客](http://coolshell.cn/)
+第一次打开的一瞬间提醒我不要用百度搜索...
+- [司徒正美的博客](http://www.cnblogs.com/rubylouvre/)
+avalon作者
+- [Superlin读书笔记](http://read.liuwanlin.info/index.html)
+我觉得这种用gitbook做读书笔记的方式挺好的，有空试试，一目了然的看见读书的书单
+- [efe羡辙](http://zhangwenli.com/blog/)
+- [justjavac(迷渡)](http://yanhaijing.com/yan_about/)
+- 
+
+## 问答社区
+- [stackoverflow](http://stackoverflow.com/)
+- [segmentfault](https://segmentfault.com)
+- github issues
+- [gitter](https://gitter.im/camsong/redux-in-chinese)
+- [v2ex](https://www.v2ex.com/)
+
+## 工具类
+- fan墙[lantern](https://getlantern.org/)
+- [google翻译](http://translate.google.cn/)
+- [oschina 在线工具](http://tool.oschina.net/)
+比较齐全
+- [smallpdf](https://smallpdf.com/cn)
+轻松玩转PDF。各种PDF工具
+- [caniuse](http://caniuse.com/)
+🍵查各种html，css，js特性在各浏览器的支持情况
+- [codepen](http://codepen.io/)
+
+## 知乎专栏
+- [pure render](https://zhuanlan.zhihu.com/purerender)
+深入react技术栈作者
+- [前端外刊评论](https://zhuanlan.zhihu.com/FrontendMagazine)
+- [小爝的日常](https://zhuanlan.zhihu.com/xiaojue)
+- [民工叔叔家的田](https://zhuanlan.zhihu.com/xufei)
+
