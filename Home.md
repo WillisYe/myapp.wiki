@@ -123,5 +123,5 @@ avalon作者
 - [民工叔叔家的田](https://zhuanlan.zhihu.com/xufei)
 - [前端教程&开发模块化/规范化/工程化/优化&工具/调试&博客/Git&面试-资源汇总](https://segmentfault.com/a/1190000007062464)
 - [书籍、类库、素材](http://natumsol.github.io/project/MyFavorite)
-
+- [前端资料库](http://f2edocs.com)
 
