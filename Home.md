@@ -121,4 +121,7 @@ avalon作者
 - [前端外刊评论](https://zhuanlan.zhihu.com/FrontendMagazine)
 - [小爝的日常](https://zhuanlan.zhihu.com/xiaojue)
 - [民工叔叔家的田](https://zhuanlan.zhihu.com/xufei)
+- [前端教程&开发模块化/规范化/工程化/优化&工具/调试&博客/Git&面试-资源汇总](https://segmentfault.com/a/1190000007062464)
+
+
 
