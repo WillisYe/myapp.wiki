@@ -101,7 +101,6 @@ avalon作者
 ## 问答社区
 - [stackoverflow](http://stackoverflow.com/)
 - [segmentfault](https://segmentfault.com)
-- github issues
 - [gitter](https://gitter.im/camsong/redux-in-chinese)
 - [v2ex](https://www.v2ex.com/)
 
