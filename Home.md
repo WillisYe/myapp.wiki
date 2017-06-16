@@ -96,7 +96,6 @@ avalon作者
 我觉得这种用gitbook做读书笔记的方式挺好的，有空试试，一目了然的看见读书的书单
 - [efe羡辙](http://zhangwenli.com/blog/)
 - [justjavac(迷渡)](http://yanhaijing.com/yan_about/)
-- 
 
 ## 问答社区
 - [stackoverflow](http://stackoverflow.com/)
